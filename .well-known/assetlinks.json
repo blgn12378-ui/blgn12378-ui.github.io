@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.blgn12378.minikkasif",
+        "sha256_cert_fingerprints": ["8B:C1:2F:A2:F7:66:A3:30:77:50:C3:50:BF:1F:03:C2:C6:3B:C7:CC:F7:E1:0E:C0:B2:9E:80:CD:28:F2:8A:34"]
+      }
+    }]
